@@ -1,0 +1,34 @@
+# kurulum promptu
+
+aşağıdaki metni olduğu gibi kopyala ve yapay zekâna yapıştır.
+
+---
+
+```
+bu klasörde benim için bir "ikinci beyin" kuracağız. amacı şu: her yeni sohbette beni unutmaman.
+
+1. klasördeki CLAUDE.md (ya da AGENTS.md) dosyasını oku ve oradaki kurallara her sohbette uy.
+2. notlar klasöründeki dört dosyaya bak: ben.md, projeler.md, kararlar.md, son-oturum.md.
+3. bu dosyaları doldurmak için bana tek tek, kısa sorular sor: kim olduğum, nasıl konuşmamı istediğim, şu an üzerinde çalıştığım işler, daha önce verdiğim önemli kararlar.
+4. cevaplarımla dosyaları doldur, sonra bana ne yazdığını kısaca göster.
+5. bundan sonra her sohbete bu notları okuyarak başla, sohbet bitince son-oturum.md'yi güncelle.
+
+güvenlik kuralları (bunlara her zaman uy):
+- yalnız bu klasörde çalış, dışındaki hiçbir dosyaya dokunma.
+- hiçbir dosyayı silme.
+- notlarımı ya da bilgisayarımdaki hiçbir bilgiyi internete veya başka bir servise gönderme.
+- komut çalıştırman ya da bir şey kurman gerekirse önce bana sor.
+- şifre, kart, kimlik, banka bilgisi gibi gizli şeyleri notlara yazma.
+
+kurmadan önce anlamadığın bir şey varsa sor.
+```
+
+---
+
+kurulum bittikten sonra deneme: yeni bir sohbet aç ve şunu yaz:
+
+```
+nerede kalmıştık? benim hakkımda ne biliyorsun?
+```
+
+seni ve kararlarını kendisi sayıyorsa beyin çalışıyor.
