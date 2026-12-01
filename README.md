@@ -17,8 +17,9 @@ ikinci-beyin/
 └── notlar/
     ├── ben.md           → kim olduğun, nasıl konuşulmasını istediğin
     ├── projeler.md      → üzerinde çalıştığın işler
-    ├── kararlar.md      → verdiğin kararlar
-    └── son-oturum.md    → en son nerede kaldınız
+    ├── kararlar.md      → verdiğin kararlar ve düzelttiğin şeyler
+    ├── son-oturum.md    → en son nerede kaldınız
+    └── gelen.md         → "not al" dediğin hızlı notlar
 ```
 
 ## 1. klasörü bilgisayarına indir
@@ -48,7 +49,7 @@ git biliyorsan: `git clone https://github.com/sxuji/ikinci-beyin`
 bunlar bilgisayarındaki klasörü göremez, o yüzden biraz elle yapılır:
 1. yeni bir **proje** oluştur.
 2. proje talimatlarına `CLAUDE.md`'nin içeriğini yapıştır.
-3. `notlar` klasöründeki dört dosyayı projeye yükle.
+3. `notlar` klasöründeki dosyaları projeye yükle.
 4. kurulum promptunu yapıştır, sorularını cevapla.
 5. sohbet bitince "güncellenmiş notları dosya olarak ver" de, gelen dosyaları projedekilerle değiştir.
 
@@ -80,7 +81,22 @@ bu klasörde çalışan bir program yok; hepsi düz metin dosyası. indirmeden �
 ## sık sorulanlar
 
 **notlarım bir yere gidiyor mu?**
-claude, codex ve cursor'da hayır: dosyalar senin bilgisayarında durur, yapay zekâ yalnız sohbet sırasında okur. chatgpt ya da claude.ai projesine yüklediğin dosyalar ise o servise yüklenmiş olur.
+dosyalar senin bilgisayarında durur, bu repo sana hiçbir şey göndermez. ama yapay zekân bir notu okuduğunda, o not sohbetin parçası olarak kullandığın servise (anthropic, openai vb.) gider; sıradan bir mesaj yazmak gibi. chatgpt ya da claude.ai projesine yüklediğin dosyalar da o servise yüklenmiş olur. bu yüzden gizli bilgileri notlara yazma.
+
+**başka bir klasörde sohbet açınca beni tanır mı?**
+hayır. notlar yalnız bu klasörde açılan sohbette okunur. hep bu klasörde çalış; başka bir işin kodu ayrı klasörde dursun, o işin notları burada `projeler.md`'de.
+
+**notlar çoğalınca bozulur mu?**
+notlar kısa kaldıkça hayır. her şeyi kural diye yazarsan yapay zekân sana uymaya çalışırken sıradanlaşır. dosyalar uzarsa yapay zekân eskileri `arsiv/` klasörüne taşımayı önerir; ara sıra "beyni temizle" de.
+
+**uygulamanın kendi hafızası varken neden bu?**
+uygulama hafızası o uygulamaya bağlı ve neyi tuttuğunu tam göremezsin. bu notlar düz metin: okursun, düzeltirsin, başka bir yapay zekâya da aynı klasörü verirsin. ikisi birlikte de çalışır.
+
+**obsidian gerekli mi?**
+hayır. notları kendin daha rahat görmek istersen klasörü obsidian'da açabilirsin, yapay zekânın buna ihtiyacı yok.
+
+**repo güncellenirse benimkini nasıl güncellerim?**
+yapay zekâna şunu yaz: `https://github.com/sxuji/ikinci-beyin adresindeki son sürümle kuralları güncelle. notlar klasörüne dokunma, önce neyi değiştireceğini göster.`
 
 **ne yazmamalıyım?**
 şifre, kart numarası, kimlik numarası gibi gizli bilgileri bu notlara yazma.
