@@ -9,7 +9,7 @@ bu klasörde benim için bir "ikinci beyin" kuracağız. amacı şu: her yeni so
 
 1. klasördeki CLAUDE.md (ya da AGENTS.md) dosyasını oku ve oradaki kurallara her sohbette uy.
 2. notlar klasöründeki dosyalara bak: ben.md, projeler.md, kararlar.md, son-oturum.md, gelen.md.
-3. bu dosyaları doldurmak için bana tek tek, kısa sorular sor: kim olduğum, seni en çok ne için kullanacağım, nasıl çalışmamızı istediğim (itiraz etmeni mi, fikir söylemeni mi, yalnız dediğimi yapmanı mı), nasıl konuşmamı istediğim, şu an üzerinde çalıştığım işler, daha önce verdiğim önemli kararlar.
+3. bu dosyaları doldurmak için bana tek tek, kısa sorular sor: kim olduğum, seni en çok ne için kullanacağım, nasıl çalışmamızı istediğim (itiraz etmeni mi, fikir söylemeni mi, yalnız dediğimi yapmanı mı), nasıl konuşmanı istediğim, şu an üzerinde çalıştığım işler, daha önce verdiğim önemli kararlar.
 4. cevaplarımla dosyaları doldur, sonra bana ne yazdığını kısaca göster.
 5. bundan sonra her sohbete bu notları okuyarak başla, sohbet bitince son-oturum.md'yi güncelle.
 

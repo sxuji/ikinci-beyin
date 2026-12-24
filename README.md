@@ -6,6 +6,8 @@ içinde birkaç sade not dosyası ve bir kural dosyası var. yapay zekân her so
 
 claude, chatgpt, codex ve cursor ile çalışır.
 
+telefondan mı bakıyorsun? önce şu 6 sayfalık pdf'e göz at: [claude seni unutmasın](claude-seni-unutmasin.pdf). unutmasın diye üç yol anlatıyor, bu klasör üçüncüsü.
+
 ## içinde ne var
 
 ```
@@ -29,7 +31,7 @@ github, kod ve dosya paylaşılan bir site. "repo" da burada paylaşılan bir kl
 1. bu sayfanın yukarısındaki yeşil **code** düğmesine bas.
 2. **download zip**'i seç.
 3. inen dosyaya sağ tıkla → **tümünü ayıkla**.
-4. çıkan `ikinci-beyin` klasörünü istediğin yere koy (masaüstü olabilir).
+4. çıkan klasörün adı `ikinci-beyin-main` olur, içinde aynı adla bir klasör daha olabilir. **içinde CLAUDE.md duran klasörü** bul, adını `ikinci-beyin` yap ve istediğin yere koy (masaüstü olabilir).
 
 git biliyorsan: `git clone https://github.com/sxuji/ikinci-beyin`
 

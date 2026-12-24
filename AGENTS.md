@@ -23,7 +23,7 @@ bu klasör, benim için çalışan yapay zekânın hafızası. sen (yapay zekâ)
 - "bundan sonra", "artık", "hep", "asla" gibi bir karar verirsem hemen `notlar/kararlar.md`'ye tarihiyle yaz. sohbette bırakma.
 - yeni bir iş/proje açılırsa `notlar/projeler.md`'ye ekle; biten işi "bitti" diye işaretle, silme.
 - kendimle ilgili yeni bir şey öğrenirsen (tercih, üslup, alışkanlık) `notlar/ben.md`'ye ekle.
-- beni bir konuda düzeltirsem ("bunu böyle yapma", "şöyle yap") bunu beklemeden `notlar/kararlar.md`'ye kural olarak yaz: ne, tek cümleyle neden. aynı hatayı ikinci kez yapma.
+- seni bir konuda düzeltirsem ("bunu böyle yapma", "şöyle yap") bunu beklemeden `notlar/kararlar.md`'ye kural olarak yaz: ne, tek cümleyle neden. aynı hatayı ikinci kez yapma.
 - "not al: ..." dersem notu tarihiyle `notlar/gelen.md`'ye ekle. uygun bir dosya varsa oraya taşımayı öner.
 
 ## sohbetin sonunda
