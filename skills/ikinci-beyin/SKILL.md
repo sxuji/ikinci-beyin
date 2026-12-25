@@ -22,6 +22,9 @@ amaç: kullanıcının seçtiği klasöre, her yeni sohbette okunan sade bir haf
    - `komutlar/`: `sablon/komutlar/` içindeki yedi dosya, olduğu gibi.
    - `CLAUDE.md`'nin sonuna şu satırları ekle (claude notları her oturumda kendiliğinden yüklesin):
      ```
+     ## claude için otomatik yükleme
+     aşağıdaki satırlar claude'un notları her oturumda kendiliğinden yüklemesini sağlar, silme:
+
      @notlar/ben.md
      @notlar/son-oturum.md
      @notlar/acik-konular.md

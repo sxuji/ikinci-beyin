@@ -130,7 +130,7 @@ uygulama hafızası o uygulamaya bağlı ve neyi tuttuğunu tam göremezsin. bu 
 hayır. notları kendin daha rahat görmek istersen klasörü obsidian'da açabilirsin, yapay zekânın buna ihtiyacı yok.
 
 **repo güncellenirse benimkini nasıl güncellerim?**
-"beyni güncelle" yaz. klasörünü eskiden indirdiysen ve `komutlar` klasörü yoksa şunu yaz: `https://github.com/sxuji/ikinci-beyin adresindeki son sürümle kuralları ve komutlar klasörünü güncelle. notlarıma dokunma, yalnız eksik not dosyalarını ekle, eski dosyaları arsiv klasörüne kopyala, önce neyi değiştireceğini göster.`
+"beyni güncelle" yaz. klasörünü eskiden indirdiysen ve `komutlar` klasörü yoksa şunu yaz: `https://github.com/sxuji/ikinci-beyin adresindeki son sürümle kuralları ve komutlar klasörünü güncelle. notlarıma dokunma, yalnız eksik not dosyalarını ekle ve not dosyalarının başındaki > ile başlayan açıklama satırlarını yenile, eski dosyaları arsiv klasörüne kopyala, önce neyi değiştireceğini göster.`
 
 **ne yazmamalıyım?**
 şifre, kart numarası, kimlik numarası gibi gizli bilgileri bu notlara yazma.
