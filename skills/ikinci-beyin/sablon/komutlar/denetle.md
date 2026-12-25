@@ -5,7 +5,7 @@ amaç: notlarda yazanın bugün hâlâ doğru olup olmadığına bakmak. bu bir 
 ## bak
 1. `notlar/` içindeki dosyaları oku. `notlar/ozel/` ve `arsiv/` hariç.
 2. şunları ara:
-   - tarihi geçmiş ama hâlâ açık duran konu
+   - son günü geçmiş ya da uzun süredir hiç ilerlememiş açık konu
    - "bekliyor" yazan ama başka bir notta bittiği görünen iş
    - birbirini tutmayan iki kural ya da karar
    - yalnız bir projeyi ilgilendirdiği hâlde "her zaman geçerli" bölümünde duran kural

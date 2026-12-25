@@ -2,7 +2,7 @@
 
 amaç: kurulumun sağlam olup olmadığını görmek. yalnız bak, düzeltmeden önce sor.
 
-1. şu dosyalar yerinde mi: `CLAUDE.md`, `AGENTS.md`, `notlar/ben.md`, `notlar/son-oturum.md`, `notlar/acik-konular.md`, `notlar/projeler.md`, `notlar/kararlar.md`.
+1. şu dosyalar yerinde mi: `CLAUDE.md`, `AGENTS.md`, `notlar/ben.md`, `notlar/son-oturum.md`, `notlar/acik-konular.md`, `notlar/projeler.md`, `notlar/kararlar.md` ve `CLAUDE.md`'nin "komutlar" bölümünde adı geçen bütün `komutlar/` dosyaları.
 2. `CLAUDE.md` ile `AGENTS.md` aynı kuralları mı söylüyor? `CLAUDE.md`'nin sonunda `@notlar/...` satırları fazladan durur, bu normal.
 3. o `@notlar/...` satırlarındaki her dosya gerçekten var mı?
 4. bu sohbetin başında notları okudun mu? `ben.md`'den bir bilgi söyle ve nereden bildiğini yaz. dosyayı şimdi açtıysan "başta okumamıştım" de.

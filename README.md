@@ -28,6 +28,10 @@ ikinci-beyin/
     ├── kaynaklar.md     → kaydettiğin link, makale ve videolar
     ├── gelen.md         → "not al" dediğin hızlı notlar
     └── proje/           → büyüyen her proje için ayrı dosya
+
+sonradan gerekirse açılanlar:
+    arsiv/               → biten ve eskiyen notlar, hiçbiri silinmez
+    notlar/ozel/         → sen adını söylemeden açılmayan notlar
 ```
 
 ## 1. klasörü bilgisayarına indir
@@ -57,7 +61,7 @@ git biliyorsan: `git clone https://github.com/sxuji/ikinci-beyin`
 bunlar bilgisayarındaki klasörü göremez, o yüzden biraz elle yapılır:
 1. yeni bir **proje** oluştur.
 2. proje talimatlarına `CLAUDE.md`'nin içeriğini yapıştır.
-3. `notlar` klasöründeki dosyaları projeye yükle.
+3. `notlar` ve `komutlar` klasörlerindeki dosyaları projeye yükle.
 4. kurulum promptunu yapıştır, sorularını cevapla.
 5. sohbet bitince "güncellenmiş notları dosya olarak ver" de, gelen dosyaları projedekilerle değiştir.
 
@@ -91,7 +95,7 @@ ezberlemen gerekmez, bunları düz cümleyle yaz:
 | `başka klasörde de kullan` | öbür projelerinde de seni tanıması için ekleyeceğin metni verir |
 | `beyni güncelle` | kuralların yeni sürümünü getirir, notlarına dokunmaz |
 
-bunlar program değil, yapay zekânın okuyup uyguladığı yazılı adımlar. chatgpt ya da claude.ai web sitesinde kullanacaksan `komutlar` klasöründeki dosyaları da projeye yükle.
+bunlar program değil, yapay zekânın okuyup uyguladığı yazılı adımlar.
 
 ## güvenlik
 
